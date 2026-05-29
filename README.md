@@ -9,6 +9,12 @@ This is an AI-powered backend service that converts natural language questions i
 - **Analytics:** Tracks query execution metrics and identifies common keywords.
 - **Docker & Kubernetes:** Ready for containerized deployment.
 
+##Images
+<img width="1820" height="863" alt="Screenshot 2026-05-28 130049" src="https://github.com/user-attachments/assets/5f85f97a-3a90-4368-a9b5-2c0014848b0f" />
+<img width="1801" height="846" alt="Screenshot 2026-05-28 130151" src="https://github.com/user-attachments/assets/26c25e5c-6cea-4925-9b4a-6cedebb47308" />
+<img width="1775" height="884" alt="Screenshot 2026-05-28 130225" src="https://github.com/user-attachments/assets/03949e9c-b7a2-49c8-9589-c72695f1697b" />
+<img width="1778" height="676" alt="Screenshot 2026-05-28 130248" src="https://github.com/user-attachments/assets/e24454f1-68b8-4edd-a81a-a6f33699fa91" />
+
 ## Setup Instructions
 
 ### Local Environment
