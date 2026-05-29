@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: edtech-backend
+  labels:
+    app: edtech-backend
+spec:
+  containers:
+  - name: fastapi-container
+    image: edtech-backend:latest
+    imagePullPolicy: Never
+    ports:
+    - containerPort: 8000
+    resources:
+      requests:
+        memory: "128Mi"
+        cpu: "250m"
+      limits:
+        memory: "256Mi"
+        cpu: "500m"
